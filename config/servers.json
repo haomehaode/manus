@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "baidu-suggestions": {
+      "type": "stdio",
+      "command": "C:\\Users\\yangchaozhong\\Desktop\\MCP\\baidu-suggestions\\venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\yangchaozhong\\Desktop\\MCP\\baidu-suggestions\\mcp_server.py"],
+      "env": {
+        "PYTHONPATH": "."
+      },
+      "timeout": 100000,
+      "description": "百度搜索建议获取服务，提供搜索下拉建议、相关搜索、大家还在搜等功能"
+    },
+    "windows-mcp": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "${__dirname}/../mcpserver/Windows-MCP",
+        "run",
+        "main.py"
+      ],
+      "env": {
+        "PYTHONPATH": "."
+      },
+      "timeout": 30000,
+      "description": "Windows MCP服务器，提供Windows桌面自动化功能，包括鼠标点击、键盘输入、应用启动、窗口控制等"
+    }
+  }
+}
